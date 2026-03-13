@@ -13,6 +13,7 @@ export class MainPage extends BasePage {
     readonly loginModal: Locator;
     readonly aboutBtn: Locator;
     readonly searchInput: Locator;
+    readonly advertisementCard: Locator
     constructor(page: Page) {
         super(page);
         this.header = page.locator("header");
@@ -24,6 +25,8 @@ export class MainPage extends BasePage {
         this.loginModal = page.locator("[data-marker=\"login-modal-content\"]");
         this.aboutBtn = page.locator("[data-marker=\"about-button\"]");
         this.searchInput = page.locator("[data-marker=\"search-input\"]");
+       this.advertisementCard = page.locator("[data-marker=\"advertisement-card\"]")
+
     }
 
     protected root(): Locator {
@@ -38,8 +41,19 @@ export class MainPage extends BasePage {
 
     async openAboutPage() {
         await this.aboutBtn.click()
-        //await this.page.goBack()
-        //await this.page.goForward()
+        await this.page.goBack()
+        await this.page.goForward()
+    }
+
+    async clickOnFirstItem() {
+        await this.advertisementCard.nth(0).click()
+    }
+
+
+    async clickOnItem() {
+        await this.advertisementCard.filter({
+            hasText: "zRrsZzygwXfTKzgswOYSJPmYAL"
+        }).click()
     }
 
 

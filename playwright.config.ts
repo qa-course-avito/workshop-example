@@ -15,7 +15,7 @@ export default defineConfig({
     baseURL: BASE_URL,
     trace: "on-first-retry",
     launchOptions: {
-      slowMo: 1000,
+      slowMo: 5000,
     },
     // Настройку headless отключить по умолчанию
     headless: false,

@@ -7,9 +7,10 @@ test("Делаем разные штуки", async ({ page }) => {
 
     //act
     await mainPage.openMainPage();
-    //await mainPage.clickOnFirstAdv();
-    //await mainPage.fillSearchInput("СОБАКА")
-    //await mainPage.openAboutPage()
+    //await mainPage.clickOnFirstItem();
+    //await mainPage.clickOnItem();
+    //await mainPage.openAboutPage();
+    //await mainPage.fillSearchInput("zRrsZzygwXfTKzgswOYSJPmYAL")
 
     //assert
     //await mainPage.openMainPage();
